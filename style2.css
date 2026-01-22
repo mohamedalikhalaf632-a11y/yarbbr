@@ -1,0 +1,75 @@
+body{
+    background-image: url(image2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    image-rendering: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    
+}
+ 
+form{
+    font-size: large;
+    color: red ;
+    margin-bottom: 15px;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: 100vh;
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+.form-box{
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+input{
+    margin-bottom: 15px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+.Login-btn{
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: red;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-left: 9px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.Login-btn:hover{
+    transform: scale(1.05);
+    background: #ffd45a;
+}
+
+.Login-container{
+    position: relative;
+    left: 10px;
+}
+
+::placeholder{
+    position: relative;
+    left: 70px;
+    font-family:'Poppins', sans-serif;;
+}
